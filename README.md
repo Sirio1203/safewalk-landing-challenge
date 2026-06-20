@@ -83,14 +83,10 @@ https://github.com/TU-USUARIO/safewalk-landing-challenge
 
 El Landing Page será desplegado mediante GitHub Pages.
 
-Enlace del Landing Page:
+## Repositorio
 
-```text
-------------------
-```
+https://github.com/ihc-safewalk-peru/safewalk-landing-challenge
 
-Cuando el Landing Page esté publicado, colocar el enlace en este formato:
+## Landing Page
 
-```text
--------------------------------------------
-```
+Pendiente de despliegue en GitHub Pages.
