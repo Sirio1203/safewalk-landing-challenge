@@ -65,32 +65,8 @@ public/
 
 ## Repositorio
 
-El repositorio del proyecto será publicado en GitHub.
-
-Enlace del repositorio:
-
-```text
-Pendiente de publicación en GitHub.
-```
-
-Cuando el repositorio esté creado, colocar el enlace en este formato:
-
-```text
-https://github.com/TU-USUARIO/safewalk-landing-challenge
-```
+https://github.com/ihc-safewalk-peru/safewalk-landing-challenge
 
 ## Landing Page
 
-El Landing Page será desplegado mediante GitHub Pages.
-
-Enlace del Landing Page:
-
-```text
-------------------
-```
-
-Cuando el Landing Page esté publicado, colocar el enlace en este formato:
-
-```text
--------------------------------------------
-```
+https://ihc-safewalk-peru.github.io/safewalk-landing-challenge/
