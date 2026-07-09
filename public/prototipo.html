@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prototipo | SafeWalk Perú</title>
+
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/styles/styles.css" />
+</head>
+
+<body>
+<header>
+  <nav class="navbar">
+    <div class="logo">🛡 SafeWalk Perú</div>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul class="menu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="caracteristicas.html">Características</a></li>
+      <li><a href="como-funciona.html">Cómo funciona</a></li>
+      <li><a href="prototipo.html" class="active">Prototipo</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<main>
+  <section class="prototype-section" id="prototipo">
+    <div class="section-header">
+      <span class="section-tag">PROTOTIPO INTERACTIVO</span>
+      <h2>SafeWalk Perú en acción</h2>
+      <div class="line"></div>
+      <p>
+        Flujos simulados con JavaScript para mapa de riesgo, rutas seguras,
+        reportes, alertas, botón de pánico, perfil, historial y comunidad.
+      </p>
+    </div>
+
+    <div class="prototype-tabs">
+      <a href="#reportes">Reportes</a>
+      <a href="#panico">Pánico</a>
+      <a href="#mapa-riesgo">Mapa</a>
+      <a href="#rutas">Rutas</a>
+      <a href="#alertas">Alertas</a>
+      <a href="#perfil">Perfil</a>
+      <a href="#historial">Historial</a>
+      <a href="#comunidad">Comunidad</a>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-white" id="video">
+    <div class="section-header">
+      <span class="section-tag">VIDEO PROMOCIONAL</span>
+      <h2>Conoce la propuesta</h2>
+      <div class="line"></div>
+      <p>Espacio reservado para agregar el video promocional real más adelante.</p>
+    </div>
+
+    <div class="prototype-video">
+      <video controls preload="metadata">
+        <source src="assets/video/video-presentacion.mp4" type="video/mp4" />
+        Tu navegador no puede reproducir este video.
+      </video>
+    </div>
+  </section>
+
+  <section class="prototype-section" id="reportes">
+    <div class="section-header">
+      <h2>Reportes Colaborativos</h2>
+      <p>US15-US20: reportes ciudadanos, evidencia pendiente y validación útil/no útil.</p>
+    </div>
+
+    <div class="prototype-layout">
+      <div class="card">
+        <div class="prototype-card-head">
+          <h3>Reportes recientes</h3>
+          <button id="newReportBtn" class="btn-orange">Nuevo reporte</button>
+        </div>
+
+        <div class="report-list" id="reportsList"></div>
+      </div>
+
+      <form class="card" id="reportForm">
+        <h3>Reportar incidente</h3>
+
+        <div class="field">
+          <label for="reportType">Tipo</label>
+          <select id="reportType">
+            <option value="">Selecciona</option>
+            <option>Robo</option>
+            <option>Acoso</option>
+            <option>Asalto</option>
+            <option>Luminaria malograda</option>
+            <option>Presencia sospechosa</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="reportLocation">Ubicación</label>
+          <input id="reportLocation" type="text" placeholder="Ej. Jr. Los Pinos 320" />
+        </div>
+
+        <div class="field">
+          <label for="reportDescription">Descripción</label>
+          <textarea id="reportDescription" placeholder="Describe lo ocurrido"></textarea>
+        </div>
+
+        <!-- TODO: implementar adjunto real de evidencia. -->
+        <div class="prototype-placeholder prototype-small">Adjuntar evidencia pendiente</div>
+        <button class="btn-orange" type="submit">Enviar reporte</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-white" id="panico">
+    <div class="panic-strip">
+      <div>
+        <span class="section-tag">US25-US29</span>
+        <h2>Botón de Pánico</h2>
+        <p>
+          Al confirmar, se simula el envío de ubicación a contactos de emergencia.
+          Gesto rápido informado, no implementado en este prototipo.
+        </p>
+      </div>
+
+      <button id="panicButton" class="panic-button">PÁNICO</button>
+    </div>
+  </section>
+
+  <section class="prototype-section" id="mapa-riesgo">
+    <div class="section-header">
+      <h2>Mapa de Riesgo</h2>
+      <p>US01-US07: zonas por nivel, filtros, detalle, fuentes y puntos seguros cercanos.</p>
+    </div>
+
+    <div class="prototype-layout">
+      <div class="card">
+        <div class="filter-row">
+          <div class="field">
+            <label for="crimeFilter">Tipo de delito</label>
+            <select id="crimeFilter">
+              <option value="all">Todos</option>
+              <option value="robo">Robo</option>
+              <option value="acoso">Acoso</option>
+              <option value="asalto">Asalto</option>
+              <option value="luminaria">Luminaria malograda</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="timeFilter">Horario</label>
+            <select id="timeFilter">
+              <option value="all">Todos</option>
+              <option value="manana">Mañana</option>
+              <option value="tarde">Tarde</option>
+              <option value="noche">Noche</option>
+              <option value="madrugada">Madrugada</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="risk-map-panel" aria-label="Mapa de riesgo SafeWalk Perú">
+          <img src="assets/images/mapa-riesgo.png" alt="Mapa de riesgo SafeWalk Perú" />
+          <div class="risk-map" id="riskMap"></div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <div id="riskDetail"></div>
+
+        <h3>Puntos de seguridad cercanos</h3>
+        <ul class="detail-list">
+          <li>Comisaría Central · 450 m</li>
+          <li>Serenazgo Municipal · 600 m</li>
+          <li>Farmacia 24 horas · 300 m</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-white" id="rutas">
+    <div class="section-header">
+      <h2>Rutas Seguras</h2>
+      <p>US08-US14: origen, destino, comparación de rutas, navegación, favoritos e incidentes.</p>
+    </div>
+
+    <div class="card prototype-wide">
+      <form id="routeForm" class="filter-row">
+        <div class="field">
+          <label for="routeOrigin">Origen</label>
+          <input id="routeOrigin" type="text" placeholder="Ej. Av. Arequipa 1200" />
+        </div>
+
+        <div class="field">
+          <label for="routeDestination">Destino</label>
+          <input id="routeDestination" type="text" placeholder="Ej. Parque Kennedy" />
+        </div>
+
+        <button class="btn-orange" type="submit">Calcular ruta segura</button>
+      </form>
+
+      <div class="route-result" id="routeResult">
+        <article class="card route-card">
+          <h3>Ruta segura</h3>
+          <p>Ingresa origen y destino para simular resultados.</p>
+        </article>
+
+        <article class="card route-card fast">
+          <h3>Ruta rápida</h3>
+          <p>La comparación aparecerá aquí.</p>
+        </article>
+      </div>
+
+      <div class="route-actions">
+        <button class="btn-ghost" data-toast="Navegación segura iniciada de forma simulada.">Iniciar navegación</button>
+        <button class="btn-ghost" data-toast="Ruta guardada como favorita.">Guardar ruta favorita</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-white" id="alertas">
+    <div class="section-header">
+      <h2>Alertas y Notificaciones</h2>
+      <p>US21-US24: configuración, tipos, modo discreto y resumen diario.</p>
+    </div>
+
+    <div class="prototype-grid-3">
+      <article class="card">
+        <div class="toggle-row">
+          <span>Alertas activas</span>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <p>Recibe avisos al acercarte a zonas peligrosas.</p>
+        <button class="btn-ghost" data-toast="Alerta simulada: zona roja a 250 metros.">Simular alerta</button>
+      </article>
+
+      <article class="card">
+        <h3>Tipos de alerta</h3>
+        <div class="chip-list">
+          <button class="chip active">Robo</button>
+          <button class="chip active">Acoso</button>
+          <button class="chip">Asalto</button>
+          <button class="chip">Luminaria</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="toggle-row">
+          <span>Modo discreto</span>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <p>Resumen diario: 2 zonas seguras y 1 zona de riesgo frecuente.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-white" id="perfil">
+    <div class="section-header">
+      <h2>Perfil y Contactos</h2>
+      <p>US30-US34: datos personales, hasta 5 contactos, zonas frecuentes, ubicación y privacidad.</p>
+    </div>
+
+    <div class="prototype-layout">
+      <form class="card" id="profileForm">
+        <div class="field">
+          <label>Nombre</label>
+          <input value="Ana García" />
+        </div>
+
+        <div class="profile-image-card">
+          <img src="assets/images/imagen-perfil.png" alt="Perfil de usuario SafeWalk" />
+        </div>
+
+        <div class="field">
+          <label>Zona frecuente</label>
+          <input value="Miraflores" />
+        </div>
+
+        <div class="field">
+          <label>Privacidad</label>
+          <select>
+            <option>Compartir solo con contactos</option>
+            <option>Compartir temporalmente</option>
+            <option>No compartir</option>
+          </select>
+        </div>
+
+        <button class="btn-orange" type="submit">Guardar perfil</button>
+      </form>
+
+      <div class="card">
+        <h3>Contactos de emergencia</h3>
+        <ul class="detail-list">
+          <li>Mamá · 999 111 222</li>
+          <li>Hermano · 988 444 555</li>
+          <li>Amiga · 977 333 222</li>
+          <li>Contacto 4 disponible</li>
+          <li>Contacto 5 disponible</li>
+        </ul>
+        <button class="btn-ghost" data-toast="Ubicación en tiempo real compartida de forma simulada.">Compartir ubicación simulada</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="prototype-section" id="historial">
+    <div class="section-header">
+      <h2>Historial y Estadísticas</h2>
+      <p>US35-US38: rutas recorridas, reportes enviados, estados y compartir historial.</p>
+    </div>
+
+    <div class="prototype-layout">
+      <div class="card">
+        <h3>Historial</h3>
+        <div id="historyList" class="history-list"></div>
+        <button class="btn-orange" data-toast="Historial de ruta segura compartido.">Compartir historial</button>
+      </div>
+
+      <div class="card">
+        <h3>Estadísticas simples</h3>
+        <p>Zonas seguras vs zonas de riesgo</p>
+        <div class="progress-bar"><span style="width: 68%;"></span></div>
+        <div class="prototype-stats">
+          <div><strong>68%</strong><span>Seguras</span></div>
+          <div><strong>32%</strong><span>Riesgo</span></div>
+          <div><strong>4</strong><span>Reportes</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-white" id="comunidad">
+    <div class="section-header">
+      <h2>Comunidad y Validación</h2>
+      <p>US39-US42: reputación, ranking y confirmación de reportes de otros usuarios.</p>
+    </div>
+
+    <div class="prototype-layout">
+      <div class="card">
+        <h3>Ranking de colaboradores</h3>
+        <div id="rankingList" class="ranking-list"></div>
+      </div>
+
+      <div class="card">
+        <h3>Validar reporte</h3>
+        <p>Presencia sospechosa reportada en Parque Sur.</p>
+        <div class="route-actions">
+          <button class="btn-ghost" data-toast="Reporte confirmado. Sumaste puntos de reputación.">Confirmar</button>
+          <button class="btn-ghost" data-toast="Reporte negado. Gracias por validar.">Negar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prototype-section prototype-blue" id="interes">
+    <div class="prototype-layout">
+      <div>
+        <h2>Registro de interés</h2>
+        <p>Déjanos tus datos para recibir novedades del lanzamiento de SafeWalk Perú.</p>
+      </div>
+
+      <form id="interestForm" class="card">
+        <div class="field">
+          <label>Nombre</label>
+          <input type="text" required placeholder="Tu nombre" />
+        </div>
+
+        <div class="field">
+          <label>Correo</label>
+          <input type="email" required placeholder="tu@correo.com" />
+        </div>
+
+        <button class="btn-orange" type="submit">Enviar interés</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>🛡 SafeWalk Perú</h2>
+
+      <p>
+        Nuestra misión es hacer de las calles del Perú un lugar más seguro a
+        través de la tecnología y la colaboración ciudadana.
+      </p>
+
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" aria-label="X">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Producto</h3>
+      <a href="caracteristicas.html">Características</a>
+      <a href="prototipo.html#mapa-riesgo">Mapa de riesgo</a>
+      <a href="prototipo.html#rutas">Rutas seguras</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Comunidad</h3>
+      <a href="prototipo.html#reportes">Reportar incidente</a>
+      <a href="prototipo.html#comunidad">Validación ciudadana</a>
+      <a href="prototipo.html#historial">Historial</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Legal</h3>
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+
+  <div class="footer-divider"></div>
+
+  <div class="footer-copy">
+    © 2026 SafeWalk Perú. Todos los derechos reservados.
+  </div>
+</footer>
+
+<div class="modal" id="panicModal" aria-hidden="true">
+  <div class="modal-content">
+    <h2>Confirmar emergencia</h2>
+    <p>Se enviará tu ubicación a tus contactos de emergencia.</p>
+    <!-- TODO: reemplazar por grabación real si el alcance técnico lo permite. -->
+    <div class="prototype-placeholder prototype-small">Grabación de audio pendiente</div>
+
+    <div class="modal-actions">
+      <button class="btn-outline" data-close>Cancelar</button>
+      <button class="danger-btn" id="confirmPanic">Confirmar emergencia</button>
+      <button class="btn-ghost" id="pinDeactivate">Desactivar con PIN</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/scripts/main.js"></script>
+</body>
+</html>

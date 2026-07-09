@@ -53,12 +53,20 @@ public/
 ├── index.html
 ├── caracteristicas.html
 ├── como-funciona.html
+├── prototipo.html
 ├── registro.html
 ├── favicon.ico
+├── doc/
+│   └── user-stories.md
 └── assets/
     ├── styles/
     │   └── styles.css
     ├── images/
+    │   ├── imagen-perfil.png
+    │   ├── mapa-riesgo.png
+    │   └── safewalk-app.jpg
+    ├── video/
+    │   └── video-presentacion.mp4
     └── scripts/
         └── main.js
 ```

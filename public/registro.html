@@ -29,10 +29,15 @@
       <nav class="navbar">
         <div class="logo">🛡 SafeWalk Perú</div>
 
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
         <ul class="menu">
           <li><a href="index.html">Inicio</a></li>
           <li><a href="caracteristicas.html">Características</a></li>
           <li><a href="como-funciona.html">Cómo funciona</a></li>
+          <li><a href="prototipo.html">Prototipo</a></li>
         </ul>
 
         <div class="nav-buttons">
@@ -57,18 +62,18 @@
             mismo.
           </p>
 
-          <form>
+          <form id="registerForm" action="prototipo.html">
             <label>Nombre completo</label>
-            <input type="text" placeholder="👤 Ej. Juan Pérez" />
+            <input id="fullName" type="text" placeholder="👤 Ej. Juan Pérez" required />
 
             <label>Correo electrónico</label>
-            <input type="email" placeholder="✉️ tu@correo.com" />
+            <input id="email" type="email" placeholder="✉️ tu@correo.com" required />
 
             <label>Contraseña</label>
-            <input type="password" />
+            <input id="password" type="password" required />
 
             <label>Confirmar contraseña</label>
-            <input type="password" />
+            <input id="confirmPassword" type="password" required />
 
             <button type="submit" class="register-btn">Crear cuenta</button>
 
