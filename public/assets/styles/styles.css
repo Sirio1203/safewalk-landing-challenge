@@ -1294,6 +1294,14 @@ body {
   font-weight: 600;
 }
 
+.login-message {
+  min-height: 22px;
+  margin: 14px 0 0;
+  color: #0f766e;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
 .terms {
   text-align: center;
   margin-top: 15px;

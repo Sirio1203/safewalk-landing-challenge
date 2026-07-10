@@ -329,6 +329,16 @@ function setupInteractions() {
   $$("[data-toast]").forEach((button) => {
     button.addEventListener("click", () => showToast(button.dataset.toast));
   });
+
+  const loginForm = $("#loginForm");
+  if (loginForm) {
+    loginForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (loginForm.checkValidity()) {
+        window.location.href = "prototipo.html";
+      }
+    });
+  }
 }
 
 document.addEventListener("DOMContentLoaded", () => {

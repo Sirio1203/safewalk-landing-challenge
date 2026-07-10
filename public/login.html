@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Iniciar sesión | SafeWalk Perú</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <header>
+      <nav class="navbar">
+        <div class="logo">🛡 SafeWalk Perú</div>
+
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="caracteristicas.html">Características</a></li>
+          <li><a href="como-funciona.html">Cómo funciona</a></li>
+          <li><a href="prototipo.html">Prototipo</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+          <a href="login.html" class="btn-login"> Iniciar sesión </a>
+
+          <a href="registro.html" class="btn-orange"> Regístrate gratis </a>
+        </div>
+
+        <div class="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!-- REGISTRO -->
+
+    <section class="register-page">
+      <div class="register-container">
+        <div class="register-form">
+          <h1>Bienvenido nuevamente</h1>
+
+          <p>
+            Inicia sesión para acceder a tus rutas seguras, reportes ciudadanos
+            y alertas en tiempo real.
+          </p>
+
+          <form id="loginForm">
+            <label for="loginEmail">Correo electrónico o usuario</label>
+
+            <input id="loginEmail" type="text" placeholder="✉️ tu@correo.com" autocomplete="username" required />
+
+            <label for="loginPassword">Contraseña</label>
+
+            <input id="loginPassword" type="password" placeholder="••••••••" autocomplete="current-password" minlength="6" required />
+
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 18px;
+                margin-bottom: 25px;
+                font-size: 14px;
+              "
+            >
+              <label
+                style="display: flex; align-items: center; gap: 8px; margin: 0"
+              >
+                <input type="checkbox" style="width: auto" />
+                Recordarme
+              </label>
+
+              <a
+                href="#"
+                style="color: #f97316; text-decoration: none; font-weight: 600"
+              >
+                ¿Olvidaste tu contraseña?
+              </a>
+            </div>
+
+            <button type="submit" class="register-btn">Iniciar sesión</button>
+
+            <div class="separator">
+              <span>O CONTINÚA CON</span>
+            </div>
+
+            <div class="social-login">
+              <button type="button" class="social-btn">
+                <i class="fab fa-google"></i>
+
+                Continuar con Google
+              </button>
+
+              <button type="button" class="social-btn">
+                <i class="fab fa-facebook-f"></i>
+
+                Continuar con Facebook
+              </button>
+            </div>
+
+            <p class="login-link">
+              ¿Aún no tienes cuenta?
+
+              <a href="registro.html"> Crear una cuenta </a>
+            </p>
+          </form>
+        </div>
+        <!-- PANEL DERECHO -->
+
+        <div class="register-right">
+          <!-- IMAGEN -->
+
+          <div class="register-info">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200"
+              alt="Comunidad"
+            />
+
+            <div class="overlay-card">
+              <h3>Camina con tranquilidad</h3>
+
+              <p>
+                Accede nuevamente a SafeWalk Perú para visualizar rutas seguras,
+                recibir alertas comunitarias y colaborar con miles de ciudadanos
+                que hacen del Perú un lugar más seguro.
+              </p>
+            </div>
+          </div>
+
+          <!-- TESTIMONIO -->
+
+          <div class="testimonial-card">
+            <p>
+              "Desde que utilizo SafeWalk siempre verifico mi ruta antes de
+              salir. Me siento mucho más seguro al regresar a casa."
+            </p>
+
+            <div class="testimonial-user">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300"
+                alt="Usuario"
+              />
+
+              <div>
+                <h4>Samanta R.</h4>
+
+                <span>Usuario activo · San Isidro</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ESTADÍSTICAS -->
+
+          <div class="stats">
+            <div class="stat-box">
+              <h3>50K+</h3>
+              <p>Usuarios</p>
+            </div>
+
+            <div class="stat-box">
+              <h3>12</h3>
+              <p>Distritos</p>
+            </div>
+
+            <div class="stat-box">
+              <h3>24/7</h3>
+              <p>Alertas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2>🛡 SafeWalk Perú</h2>
+
+          <p>
+            Nuestra misión es hacer de las calles del Perú un lugar más seguro a
+            través de la tecnología y la colaboración ciudadana.
+          </p>
+
+          <div class="social-icons">
+            <a href="#">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+              <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="#">
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Producto</h3>
+
+          <a href="#">Características</a>
+          <a href="#">Seguridad</a>
+          <a href="#">App Móvil</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Comunidad</h3>
+
+          <a href="#">Reportar Incidente</a>
+          <a href="#">Foro Ciudadano</a>
+          <a href="#">Historias</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Legal</h3>
+
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-copy">
+        © 2026 SafeWalk Perú. Todos los derechos reservados.
+      </div>
+    </footer>
+    <script src="assets/scripts/main.js"></script>
+  </body>
+</html>
